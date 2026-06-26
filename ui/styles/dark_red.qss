@@ -1,0 +1,240 @@
+/* =============================================
+   SYSTEM MONITOR - NEON RED / DARK THEME
+   ============================================= */
+
+* {
+    font-family: 'Consolas', 'Courier New', monospace;
+}
+
+QMainWindow, QWidget {
+    background-color: #0a0a0f;
+    color: #e0e0e0;
+}
+
+/* ---- Sidebar ---- */
+#sidebar {
+    background-color: #0d0d14;
+    border-right: 1px solid #1a1a2e;
+    min-width: 220px;
+    max-width: 220px;
+}
+
+#brand_label {
+    color: #ff1744;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    padding: 8px 4px;
+}
+
+#brand_sub {
+    color: #444466;
+    font-size: 9px;
+    letter-spacing: 5px;
+    padding-bottom: 4px;
+}
+
+#nav_button {
+    background-color: transparent;
+    color: #888899;
+    border: none;
+    border-left: 3px solid transparent;
+    text-align: left;
+    padding: 12px 20px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+#nav_button:hover {
+    background-color: #12121f;
+    color: #cc0022;
+    border-left: 3px solid #cc0022;
+}
+
+#nav_button[active="true"] {
+    background-color: #150010;
+    color: #ff1744;
+    border-left: 3px solid #ff1744;
+}
+
+/* ---- Header ---- */
+#header_bar {
+    background-color: #0d0d14;
+    border-bottom: 1px solid #1a1a2e;
+    min-height: 54px;
+    max-height: 54px;
+}
+
+#header_title {
+    color: #ff1744;
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+#clock_label {
+    color: #ff1744;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+#date_label {
+    color: #444466;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+/* ---- Stat Cards ---- */
+#stat_card {
+    background-color: #0d0d18;
+    border: 1px solid #1a1a2e;
+    border-radius: 4px;
+}
+
+#stat_card:hover {
+    border: 1px solid #ff1744;
+    background-color: #110010;
+}
+
+#card_title {
+    color: #555577;
+    font-size: 9px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+#card_value {
+    color: #ff1744;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#card_unit {
+    color: #883344;
+    font-size: 12px;
+}
+
+#card_sub {
+    color: #444455;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+/* ---- Section Headers ---- */
+#section_header {
+    color: #ff1744;
+    font-size: 10px;
+    letter-spacing: 4px;
+    font-weight: bold;
+    border-bottom: 1px solid #200010;
+    padding-bottom: 6px;
+    margin-bottom: 4px;
+}
+
+/* ---- Progress Bars ---- */
+QProgressBar {
+    background-color: #111120;
+    border: 1px solid #1a1a30;
+    border-radius: 2px;
+    height: 6px;
+    text-align: center;
+    font-size: 0px;
+}
+
+QProgressBar::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #8b0000, stop:0.5 #cc0022, stop:1 #ff1744);
+    border-radius: 2px;
+}
+
+QProgressBar[warning="true"]::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #ff4400, stop:1 #ff8800);
+}
+
+QProgressBar[critical="true"]::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #ff0044, stop:1 #ff0000);
+}
+
+/* ---- Charts ---- */
+#chart_container {
+    background-color: #0a0a12;
+    border: 1px solid #1a1a2e;
+    border-radius: 4px;
+}
+
+/* ---- Scrollbar ---- */
+QScrollBar:vertical {
+    background: #0a0a0f;
+    width: 6px;
+    border: none;
+}
+
+QScrollBar::handle:vertical {
+    background: #2a0015;
+    border-radius: 3px;
+    min-height: 20px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #ff1744;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollArea {
+    border: none;
+    background-color: transparent;
+}
+
+/* ---- Tables ---- */
+QTableWidget {
+    background-color: #0a0a12;
+    border: 1px solid #1a1a2e;
+    border-radius: 4px;
+    gridline-color: #141422;
+    color: #aaaacc;
+    font-size: 11px;
+}
+
+QTableWidget::item {
+    padding: 6px 10px;
+    border: none;
+}
+
+QTableWidget::item:selected {
+    background-color: #200010;
+    color: #ff1744;
+}
+
+QHeaderView::section {
+    background-color: #0d0d18;
+    color: #555577;
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    padding: 6px 10px;
+    border: none;
+    border-bottom: 1px solid #1a1a2e;
+}
+
+/* ---- Tooltip ---- */
+QToolTip {
+    background-color: #0d0d18;
+    color: #ff1744;
+    border: 1px solid #ff1744;
+    font-size: 10px;
+    padding: 4px 8px;
+}
+
+/* ---- Separator ---- */
+QFrame[frameShape="4"],
+QFrame[frameShape="5"] {
+    color: #1a1a2e;
+}
